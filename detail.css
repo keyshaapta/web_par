@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+        body {
+            background-color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 110px;
+            height: 90px;
+        }
+
+        .logo h1 {
+            font-family: 'Inknut Antiqua';
+            color: #a47912;
+            text-shadow: 3px 3px 6px #ffffff;
+        }
+
+        .menu-navigasi a {
+            padding: 10px 20px;
+            text-decoration: none;
+            font-family: 'Inknut Antiqua';
+            font-size: 18px;
+            color: #a47912;
+            margin: 0 10px;
+        }
+
+        .menu-navigasi a:hover {
+            color: white;
+            background-color: #a47912;
+            border-radius: 20px;
+        }
+
+        .navbar button {
+            background-color: #a47912;
+            padding: 8px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .navbar button a {
+            color: white;
+            text-decoration: none;
+            font-family: 'Inknut Antiqua';
+            font-size: 18px;
+        }
+
+        .info-user {
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .tombol-user {
+            background-color: #a47912;
+            padding: 8px 25px;
+            border-radius: 20px;
+            color: white;
+            font-family: 'Inknut Antiqua';
+            font-size: 18px;
+        }
+        
+        .menu-dropdown {
+            display: none;
+            position: absolute;
+            top: 45px;
+            right: 0;
+            background: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            min-width: 150px;
+            z-index: 1000;
+        }
+        
+        .menu-dropdown a {
+            display: block;
+            padding: 10px 20px;
+            color: #a47912;
+            text-decoration: none;
+        }
+
+        .wadah-konten {
+            margin-top: 120px;
+            padding: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .tombol-kembali {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #f0f0f0;
+            color: #a47912;
+            text-decoration: none;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .tombol-kembali:hover {
+            background-color: #a47912;
+            color: white;
+        }
+
+        .kartu-detail {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .gambar-detail {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .isi-detail {
+            padding: 40px;
+        }
+
+        .badge-kategori {
+            display: inline-block;
+            padding: 8px 20px;
+            background-color: #a47912;
+            color: white;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .isi-detail h1 {
+            font-family: 'Inknut Antiqua';
+            color: #333;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .lokasi {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .lokasi i {
+            color: #a47912;
+        }
+
+        .deskripsi {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+        .grup-tombol {
+            display: flex;
+            gap: 15px;
+        }
+
+        .tombol {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-family: 'Poppins';
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tombol-favorit {
+            background-color: #f0f0f0;
+            color: #a47912;
+        }
+
+        .tombol-favorit:hover {
+            background-color: #a47912;
+            color: white;
+        }
+
+        .tombol-favorit.aktif {
+            background-color: #ff6b6b;
+            color: white;
+        }
+
+        .tombol-balik {
+            background-color: #a47912;
+            color: white;
+        }
+
+        .tombol-balik:hover {
+            background-color: #8a6510;
+        }
